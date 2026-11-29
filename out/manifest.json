@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_utc": "2026-11-24T12:24:36+00:00",
+ "generated_utc": "2026-11-29T23:35:36+00:00",
  "through": "2026-10",
  "history_from": "1947-01",
  "complete": true,
@@ -18,16 +18,16 @@
    "bytes": 21918
   },
   "us/edges.json": {
-   "sha256": "2b0a23ffb2c8b59b6169014bb69497e754f8b551d5e4f4f74c6aa53321f7bc97",
-   "bytes": 1093927
+   "sha256": "582916d7f5c779cf9f64779006a3a1879529ce4026915fdded140ac81a5f28c9",
+   "bytes": 1093906
   },
   "us/series.json": {
-   "sha256": "8a754315cdf2ab89a4df4c4a80d261c4fb3b4690692945a4f89e350f07000ff1",
-   "bytes": 121790
+   "sha256": "8244428b7e40c64686687ed61f35501f3b53cc3f7a800fc701be76b99173057f",
+   "bytes": 121770
   },
   "us/theory.json": {
-   "sha256": "ddf653db070b9ef61909022157315181c9e1fa72336f0ffaa6d7a50b6f75387e",
-   "bytes": 88539
+   "sha256": "6749705d92b38abb49e0c6040dddf68764af7d0218e0bcbc43e906e31f646cf2",
+   "bytes": 88525
   }
  }
 }

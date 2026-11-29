@@ -1,6 +1,6 @@
 # 데이터 수집 시제품 결과
 
-생성: 2026-11-24 12:24 UTC · 기준월: 2026-10까지
+생성: 2026-11-29 23:35 UTC · 기준월: 2026-10까지
 
 ## US
 
@@ -28,7 +28,7 @@
 | Fed Balance Sheet → 10Y Real Yield (TIPS) | 0 | − | +0.20 | -0.09 | -0.19 | +0.03 | 43% | 274 | ⚪ |
 | 10Y Real Yield (TIPS) → 10Y Treasury Yield | 0 | + | +0.78 | +0.80 | +0.76 | +0.93 | 100% | 274 | ✅ |
 | 5Y Breakeven Inflation → 10Y Treasury Yield | 0 | + | +0.26 | +0.34 | +0.34 | +0.32 | 100% | 274 | ✅ |
-| Industrial Production → Unemployment Rate | 0 | − | -0.61 | -0.77 | -0.69 | -0.22 | 98% | 932 | ✅ |
+| Industrial Production → Unemployment Rate | 0 | − | -0.61 | -0.77 | -0.69 | -0.24 | 98% | 932 | ✅ |
 | Nonfarm Payrolls (change) → Unemployment Rate | 0 | − | -0.90 | -0.88 | -0.78 | -0.37 | 97% | 932 | ✅ |
 | Employment-Population Ratio → Unemployment Rate | 0 | − | -0.84 | -0.92 | -0.81 | -0.34 | 99% | 932 | ✅ |
 | Unemployment Rate → Wage Growth (YoY) | 6 | − | -0.01 | -0.15 | -0.29 | +0.02 | 37% | 223 | 🟡 |
@@ -38,9 +38,9 @@
 | WTI Crude Oil → CPI Inflation (YoY) | 0 | + | +0.42 | +0.68 | +0.72 | +0.67 | 100% | 524 | ✅ |
 | PPI Final Demand (YoY) → CPI Inflation (YoY) | 3 | + | +0.17 | +0.85 | +0.69 | +0.36 | 58% | 175 | ✅ |
 | WTI Crude Oil → 5Y Breakeven Inflation | 0 | + | +0.43 | +0.67 | +0.64 | +0.67 | 100% | 274 | ✅ |
-| Excess Bond Premium → Industrial Production | 6 | − | -0.09 | -0.50 | -0.47 | -0.10 | 82% | 628 | ✅ |
+| Excess Bond Premium → Industrial Production | 6 | − | -0.09 | -0.50 | -0.47 | -0.04 | 83% | 628 | ✅ |
 | Yield Curve (10Y-2Y) → Unemployment Rate | 12 | − | +0.02 | +0.05 | +0.05 | -0.31 | 57% | 579 | ⚪ |
-| Copper → Industrial Production | 0 | + | +0.10 | +0.40 | +0.30 | +0.18 | 84% | 790 | ✅ |
+| Copper → Industrial Production | 0 | + | +0.10 | +0.40 | +0.30 | +0.12 | 83% | 790 | ✅ |
 | Fed Funds Rate → US Dollar Index (Broad) | 0 | + | -0.18 | +0.04 | +0.16 | +0.05 | 56% | 238 | ⚪ |
 | US Dollar Index (Broad) → EUR/USD | 0 | − | -0.82 | -0.86 | -0.84 | -0.91 | 100% | 238 | ✅ |
 | US Dollar Index (Broad) → USD/JPY | 0 | + | +0.31 | +0.30 | +0.28 | +0.72 | 100% | 238 | ✅ |
@@ -67,9 +67,9 @@
 | CPI Inflation (YoY) | Core CPI (YoY) | +0.72 | 812 |
 | 5Y Breakeven Inflation | Excess Bond Premium | -0.71 | 274 |
 | Unemployment Rate | Job Openings (JOLTS) | -0.71 | 297 |
+| Industrial Production | Employment-Population Ratio | +0.70 | 932 |
 | PPI Final Demand (YoY) | Natural Gas (US) | +0.70 | 180 |
 | 5Y Breakeven Inflation | Copper | +0.70 | 274 |
-| Industrial Production | Employment-Population Ratio | +0.70 | 932 |
 | 2Y Treasury Yield | Yield Curve (10Y-2Y) | -0.68 | 593 |
 | Labor Force Participation | Employment-Population Ratio | +0.67 | 932 |
 
@@ -100,7 +100,7 @@
 | 30Y Treasury Yield | Federal Reserve Board H.15 | 1977-02 | 2026-10 | 597 |
 | 10Y Real Yield (TIPS) | Federal Reserve Board H.15 | 2003-01 | 2026-10 | 286 |
 | Excess Bond Premium | Federal Reserve Board | 1973-01 | 2026-10 | 646 |
-| M2 Money Supply | Federal Reserve Board H.6 | 1959-01 | 2026-09 | 813 |
+| M2 Money Supply | Federal Reserve Board H.6 | 1959-01 | 2026-10 | 814 |
 | Fed Balance Sheet | Federal Reserve Board H.4.1 | 2002-12 | 2026-10 | 287 |
 | WTI Crude Oil | World Bank Pink Sheet | 1982-01 | 2026-10 | 538 |
 | Brent Crude Oil | World Bank Pink Sheet | 1960-01 | 2026-10 | 802 |
