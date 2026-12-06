@@ -1,33 +1,33 @@
 {
  "schema": 1,
- "generated_utc": "2026-11-29T23:35:36+00:00",
- "through": "2026-10",
+ "generated_utc": "2026-12-06T23:47:54+00:00",
+ "through": "2026-11",
  "history_from": "1947-01",
  "complete": true,
  "files": {
   "kr/edges.json": {
-   "sha256": "f5945ed43b87e7b6dcffa1d268ef3f7c3d09a95f3bb39bc32e727734c52c8c93",
-   "bytes": 154880
+   "sha256": "548c508401eba9a88ccabe6e3f3afa2f0034e7c080ca9bfad538fec6878a0cc9",
+   "bytes": 155440
   },
   "kr/series.json": {
-   "sha256": "7eb61dc2a9a457407286af8ec7793293937114c6a729021f839a6ceebfb5fff0",
-   "bytes": 42621
+   "sha256": "25bf1bbf21c14107fb3c2f05e4b0996566980b573d32b8851419e8a1c0d7f134",
+   "bytes": 42714
   },
   "kr/theory.json": {
-   "sha256": "e73a8477a4ff3b0e901fd1533000642fcb69ccb647c1eb59f2abfba9e19220b5",
-   "bytes": 21918
+   "sha256": "04da919975f4ab439817c4258732fef25aa797ee61564178c74f8f90e46f221f",
+   "bytes": 21991
   },
   "us/edges.json": {
-   "sha256": "582916d7f5c779cf9f64779006a3a1879529ce4026915fdded140ac81a5f28c9",
-   "bytes": 1093906
+   "sha256": "fbfa1d662a8b5ea864f88493591fa7fbb86bdcfb1e5626ccd7d6a18430600586",
+   "bytes": 1096555
   },
   "us/series.json": {
-   "sha256": "8244428b7e40c64686687ed61f35501f3b53cc3f7a800fc701be76b99173057f",
-   "bytes": 121770
+   "sha256": "b4318b5e805f43fbe64b9174656cb8ea53bcc6708bd2a5225dd3dc71b382cb3b",
+   "bytes": 121925
   },
   "us/theory.json": {
-   "sha256": "6749705d92b38abb49e0c6040dddf68764af7d0218e0bcbc43e906e31f646cf2",
-   "bytes": 88525
+   "sha256": "996fe0092fbf6a1280d7a8fde1ac711d83eb0b7fac7acc2c2255452b7e88088e",
+   "bytes": 88707
   }
  }
 }
